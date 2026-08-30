@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-ao">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Solutions | Liderança em Tecnologia em Angola</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #007bff;
+            --dark-blue: #001d3d;
+            --tech-gradient: linear-gradient(135deg, #001d3d 0%, #003566 100%);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+        }
+
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .navbar-brand {
+            font-weight: 800;
+            color: var(--dark-blue) !important;
+            letter-spacing: -1px;
+        }
+
+        .hero {
+            background: var(--tech-gradient);
+            color: white;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            opacity: 0.1;
+        }
+
+        .section-title {
+            font-weight: 800;
+            color: var(--dark-blue);
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--primary);
+            margin: 10px auto;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            background: #e7f1ff;
+            color: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-tech {
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-tech:hover {
+            background-color: #0056b3;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0,123,255,0.4);
+        }
+
+        .contact-info {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 40px;
+        }
+
+        footer {
+            background: var(--dark-blue);
+            color: #a0a0a0;
+            padding: 60px 0 20px;
+        }
+
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .contact-link:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand fs-3" href="#">TECH <span class="text-primary">SOLUTIONS</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link fw-bold" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="#servicos">Serviços</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="#contacto">Contacto</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn-tech" href="tel:+244933516962">Ligar Agora</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="inicio" class="hero d-flex align-items-center">
+    <div class="container text-center text-lg-start">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-3 fw-bold mb-4">Inovação e Tecnologia sem Limites.</h1>
+                <p class="lead mb-5 opacity-75">Transformamos a sua infraestrutura digital com soluções inteligentes, seguras e prontas para o futuro do mercado angolano.</p>
+                <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                    <a href="#servicos" class="btn-tech">Ver Soluções</a>
+                    <a href="#contacto" class="btn btn-outline-light btn-lg px-4 border-2">Falar com Especialista</a>
+                </div>
+            </div>
+            <div class="col-lg-6 d-none d-lg-block">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Tech Solutions" class="img-fluid rounded-4 shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Serviços (Entrega Total de Tecnologia) -->
+<section id="servicos" class="py-5">
+    <div class="container py-5">
+        <h2 class="text-center section-title">Nossas Soluções Tecnológicas</h2>
+        <div class="row g-4">
+            
+            <!-- Suporte e Outsourcing -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="icon-box"><i class="bi bi-headset"></i></div>
+                    <h4>Suporte Técnico 24/7</h4>
+                    <p class="text-muted small">Assistência remota e presencial, manutenção preventiva e resolução de problemas críticos em tempo real.</p>
+                </div>
+            </div>
+
+            <!-- Redes e Infraestrutura -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="icon-box"><i class="bi bi-diagram-3"></i></div>
+                    <h4>Redes & Infraestrutura</h4>
+                    <p class="text-muted small">Cablagem estruturada, configuração de servidores, datacenters e gestão de redes Wi-Fi empresariais.</p>
+                </div>
+            </div>
+
+            <!-- Cibersegurança -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="icon-box"><i class="bi bi-shield-lock"></i></div>
+                    <h4>Cibersegurança</h4>
+                    <p class="text-muted small">Proteção contra ataques, firewalls avançados, antivírus corporativo e conformidade com a proteção de dados.</p>
+                </div>
+            </div>
+
+            <!-- Desenvolvimento & Software -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="icon-box"><i class="bi bi-code-square"></i></div>
+                    <h4>Software & ERP</h4>
+                    <p class="text-muted small">Sistemas de faturação certificados pela AGT, licenciamento Microsoft 365 e desenvolvimento web personalizado.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="py-5 bg-light">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <h2 class="fw-bold mb-4">Precisa de uma solução rápida?</h2>
+                <p class="text-muted mb-4">A nossa equipa está pronta para responder ao seu desafio tecnológico. Entre em contacto directo pelos canais abaixo.</p>
+                
+                <div class="contact-info">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-box mb-0 me-3" style="width: 50px; height: 50px; font-size: 1.2rem;">
+                            <i class="bi bi-telephone-fill"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Telefone</h6>
+                            <a href="tel:+244933516962" class="text-decoration-none text-dark">+244 933 516 962</a>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-0">
+                        <div class="icon-box mb-0 me-3" style="width: 50px; height: 50px; font-size: 1.2rem; background: #fff3e0; color: #ff9800;">
+                            <i class="bi bi-envelope-fill"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">E-mail Profissional</h6>
+                            <a href="mailto:solutionstech898@gmail.com" class="text-decoration-none text-dark">solutionstech898@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-7">
+                <form class="p-4 bg-white rounded-4 shadow-sm border">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold">Nome Completo</label>
+                            <input type="text" class="form-control" placeholder="Ex: João Silva">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold">Assunto</label>
+                            <select class="form-select">
+                                <option>Suporte Técnico</option>
+                                <option>Orçamento de Redes</option>
+                                <option>Software / AGT</option>
+                                <option>Cibersegurança</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small fw-bold">Mensagem</label>
+                            <textarea class="form-control" rows="4" placeholder="Como podemos ajudar a sua empresa?"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn-tech w-100 border-0">Enviar Solicitação</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container text-center text-lg-start">
+        <div class="row">
+            <div class="col-lg-4 mb-4 mb-lg-0">
+                <h4 class="text-white fw-bold mb-3">TECH SOLUTIONS</h4>
+                <p class="small">Líderes em integração tecnológica e suporte corporativo em Angola. Elevamos o padrão da sua infraestrutura digital.</p>
+            </div>
+            <div class="col-lg-4 mb-4 mb-lg-0 text-lg-center">
+                <h5 class="text-white mb-3">Links Rápidos</h5>
+                <ul class="list-unstyled small">
+                    <li><a href="#inicio" class="contact-link">Início</a></li>
+                    <li><a href="#servicos" class="contact-link">Serviços</a></li>
+                    <li><a href="#contacto" class="contact-link">Contactos</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h5 class="text-white mb-3">Sede</h5>
+                <p class="small"><i class="bi bi-geo-alt-fill text-primary me-2"></i> Luanda, Angola</p>
+                <p class="small"><i class="bi bi-clock-fill text-primary me-2"></i> Atendimento 24/7 para Emergências</p>
+            </div>
+        </div>
+        <hr class="mt-5 border-secondary">
+        <div class="row pt-3">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="small mb-0">© 2024 Tech Solutions. Todos os direitos reservados.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="contact-link me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="contact-link me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="contact-link"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
